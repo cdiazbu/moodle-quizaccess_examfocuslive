@@ -508,11 +508,13 @@ class state_manager {
                        efl.pausedseconds, efl.pausedbyteacher
                   FROM {user} u
                   JOIN ($enrolledsql) enrolled ON enrolled.id = u.id
-             LEFT JOIN {quiz_attempts} qa ON qa.id = (
-                         SELECT MAX(qa2.id)
+             LEFT JOIN (
+                         SELECT qa2.userid, MAX(qa2.id) AS attemptid
                            FROM {quiz_attempts} qa2
-                          WHERE qa2.quiz = :quizid AND qa2.userid = u.id AND qa2.preview = 0
-                       )
+                          WHERE qa2.quiz = :quizid AND qa2.preview = 0
+                       GROUP BY qa2.userid
+                       ) latest ON latest.userid = u.id
+             LEFT JOIN {quiz_attempts} qa ON qa.id = latest.attemptid
              LEFT JOIN {quizaccess_examfocuslive_att} efl ON efl.attemptid = qa.id
                  WHERE u.deleted = 0 AND u.suspended = 0 $groupclause
               ORDER BY u.lastname, u.firstname, u.id";
