@@ -9,7 +9,7 @@ CD Live Exam Control is a Moodle quiz access rule that gives authorised teachers
 3. Edit a quiz and enable **CD Live Exam Control – live proctoring**. Choose how to identify participants, whether to display progress and whether sustained focus loss should pause an attempt. Use a practice quiz to check the settings before an assessed session.
 4. Open the quiz as a teacher and choose **Open monitoring dashboard**. Start a separate attempt as an enrolled student to see live updates. Moodle teacher previews are excluded from monitoring.
 
-Version 0.3.7 is an alpha release candidate under validation. The latest published release remains 0.3.6 until the candidate has passed verification. The validation target is Moodle 4.5. See [validation and Marketplace submission](docs/VALIDACION-Y-MARKETPLACE.md) for the evidence required to declare support.
+[0.3.7 alpha](https://marketplace.moodle.com/plugins/quizaccess_examfocuslive/versions) was published on 28 November 2026 (build 2026112800). The Marketplace lists Moodle 4.4–5.3. Review the [validation record](docs/VALIDACION-Y-MARKETPLACE.md) before deployment. Test timing, saved responses and group permissions on your own Moodle version before an assessed session.
 
 ## During a quiz
 

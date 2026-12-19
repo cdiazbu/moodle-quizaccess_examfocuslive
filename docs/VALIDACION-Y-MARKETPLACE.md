@@ -1,4 +1,16 @@
-# CD Live Exam Control 0.3.6
+# CD Live Exam Control 0.3.7
+
+Versión alfa publicada el 28 de noviembre de 2026, compilación 2026112800.
+[Marketplace](https://marketplace.moodle.com/plugins/quizaccess_examfocuslive/versions) incluye Moodle 4.4 a 5.3.
+
+## Comprobaciones de 0.3.7
+
+- [Integración continua de la revisión](https://github.com/cdiazbu/moodle-quizaccess_examfocuslive/actions/runs/46037419573).
+- El 19 de diciembre de 2026 pasaron 13 pruebas de JavaScript del repositorio.
+- En Moodle 4.5.17+ y 5.0.12 con PHP 8.2 y PostgreSQL 17 se comprobó la conservación de la activación y del periodo de gracia al duplicar un cuestionario, importar y copiar un curso. Se utilizaron datos ficticios con CD ExamFocus instalado.
+- Estas comprobaciones no cubren la interacción simultánea de los dos monitores durante un intento real. Quedan pendientes las pruebas de aula de esta guía y la validación equivalente de las demás ramas anunciadas.
+
+## Registro histórico de 0.3.6
 
 **Versión candidata para Moodle 4.5 · compilación 2026111500 · 15 de noviembre de 2026**
 
